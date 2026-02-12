@@ -1,0 +1,31 @@
+class Stos {
+    private Object[] tablica;
+    private int top, pojemnosc;
+
+    public Stos(int pojemnosc) {
+        this.pojemnosc = pojemnosc;
+        this.tablica = new Object[pojemnosc];
+        this.top = -1;
+    }
+
+    public boolean push(int x) {
+        // TODO: Dodaj x na wierzch (top++), jeśli niepełny
+        // Zwróć false jeśli pełny (top == pojemnosc - 1)
+        return false;
+    }
+
+    public int pop() {
+        // TODO: Usuń i zwróć element z wierzchu (tablica[top--])
+        // Zwróć -1 jeśli pusty (top < 0)
+        return -1;
+    }
+
+    public int peek() {
+        // TODO: Zwróć element na wierzchu bez usuwania (-1 jeśli pusty)
+        return -1;
+    }
+
+    public int size() { /* TODO */ return 0; }
+    public boolean isEmpty() { return top == -1; }
+    public boolean isFull() { return top == pojemnosc - 1; }
+}
